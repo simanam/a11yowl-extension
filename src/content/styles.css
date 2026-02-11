@@ -1,0 +1,33 @@
+/* A11yOwl Content Script Styles — namespaced to avoid conflicts */
+
+.a11yowl-highlight {
+  outline: 3px solid var(--a11yowl-color, #c93a30) !important;
+  outline-offset: 2px !important;
+  position: relative !important;
+}
+
+.a11yowl-severity-critical {
+  --a11yowl-color: #dc2626;
+  outline-style: solid !important;
+}
+
+.a11yowl-severity-high {
+  --a11yowl-color: #ea580c;
+  outline-style: solid !important;
+}
+
+.a11yowl-severity-medium {
+  --a11yowl-color: #d97706;
+  outline-style: dashed !important;
+}
+
+.a11yowl-severity-low {
+  --a11yowl-color: #2563eb;
+  outline-style: dotted !important;
+}
+
+.a11yowl-reader-highlight {
+  outline: 3px solid #5b4fcf !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 6px rgba(91, 79, 207, 0.2), 0 0 16px rgba(91, 79, 207, 0.3) !important;
+}
